@@ -33,3 +33,14 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+.env
+.netlify
+.tanstack
+test-results/
+playwright-report/
